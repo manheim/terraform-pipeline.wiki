@@ -93,7 +93,7 @@ Jenkins offers an endless list of plugins which extend its functionality, and yo
 
 * [AnsiColorPlugin](https://github.com/manheim/terraform-pipeline/blob/master/docs/AnsiColorPlugin.md) - add color to terraform plan and terraform apply
 * [WithAwsPlugin](https://github.com/manheim/terraform-pipeline/blob/master/docs/WithAwsPlugin.md) - assume IAM roles to perform deployments.
-* [ParameterStoreBuildWrapper](https://github.com/manheim/terraform-pipeline/blob/master/docs/ParameterStoreBuildWrapperPlugin.md) - pull in environment-specific configuration using AWS ParameterStore
+* [ParameterStoreBuildWrapper](https://github.com/manheim/terraform-pipeline/blob/master/docs/ParameterStoreBuildWrapperPlugin.md) - manage configuration with AWS ParameterStore
 
 Plugins can be enabled simply by calling their init() method.  Eg:
 
