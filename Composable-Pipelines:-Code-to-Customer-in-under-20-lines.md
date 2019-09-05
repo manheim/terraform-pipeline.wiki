@@ -1,5 +1,3 @@
-# Composable Pipelines: Code to Customer in under 20 lines
-
 > "...good designs fit our needs so well that the design is invisible," - Donald Norman, Design of Everyday Things [[1]](https://en.wikipedia.org/wiki/The_Design_of_Everyday_Things)
 
 ### What is a deployment pipeline?
